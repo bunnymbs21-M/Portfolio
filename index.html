@@ -1,20 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-	
-  
-  
-  
-  
-  
-  
-  
-  
-  
+    <header class="header">
+        <a href="#" class="logo"><span>Bhanu Madhavarapu.</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i id="menu-icon" class="fa fa-bars"></i>
+        <button class="visit-btn">Visit GitHub</button>
+    </header>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="your-face.jpg">
+            <div class="info-box">
+                <div class="text"><span>Student & Developer</span></div>
+                <div class="button-group">
+                    <button>Download CV</button>
+                    <button>Contact</button>
+                </div>
+                <div class="socials">
+                    <i></i>
+                    <i></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <h2 class="section-title">Experience</h2>
+        <div class="experience-info">
+            <div class="grid">
+                <div class="grid-card">
+                    <i></i>
+                    <span>Ai&ML Devloper</span>
+                    <p>Building things that hopefully compile.</p>
+                </div>
+            </div>
+            <img src="your-face.jpg">
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">Recent Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="unihop-mockup.jpg">
+                <h3>UniHop</h3>
+                <p>University carpooling platform.</p>
+                <div class="button-group">
+                    <button>Live Demo</button>
+                    <button>GitHub</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="input-box">
+            <div class="input">
+                <input placeholder="me@example.com">
+                <i></i>
+            </div>
+            <button class="btn">Submit</button>
+        </div>
+    </section>
+
+    <footer>
+        <ul>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <p class="copyright">Copyright 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
